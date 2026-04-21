@@ -7,6 +7,7 @@ from config import AGENT_SYSTEM_PROMPT, OPENAI_API_KEY, OPENAI_MODEL
 from memory import append_assistant_message, append_user_message, build_initial_messages
 from tools import TOOL_SCHEMAS, call_tool
 
+# Initialize the OpenAI client
 
 client = OpenAI(api_key=OPENAI_API_KEY)
 
